@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditya25bcy10173-a11y/Python-libraries-numpy-pandas-seaborn-matplotlib-notes"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/Python-libraries-numpy-pandas-seaborn-matplotlib-notes?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/Python-libraries-numpy-pandas-seaborn-matplotlib-notes/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/Python-libraries-numpy-pandas-seaborn-matplotlib-notes?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/Python-libraries-numpy-pandas-seaborn-matplotlib-notes/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/Python-libraries-numpy-pandas-seaborn-matplotlib-notes?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+  <a href="https://github.com/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes"><img src="https://img.shields.io/github/stars/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes/fork"><img src="https://img.shields.io/github/forks/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes/issues"><img src="https://img.shields.io/github/issues/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
 </p>
 
 
